@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <strong>Task 1 InternShip (Front-end Developer)</strong>
+  <h1>Image Gallery</h1>
+  <p>Created by Komal Shehzadi</p>
+</header>
+
+<section class="featured">
+  <h2>Explore Gallery</h2>
+  <p>Click any image to view</p>
+</section>
+
+<div class="filters">
+  <button data-category="all" class="active">All</button>
+  <button data-category="nature">Nature</button>
+  <button data-category="animal">Animal</button>
+  <button data-category="birds">Birds</button>
+  <button data-category="cars">Cars</button>
+</div>
+
+<main class="gallery"></main>
+
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <button class="prev">‹</button>
+  <img class="lightbox-img"/>
+  <button class="next">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
